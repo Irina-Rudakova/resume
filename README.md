@@ -1,5 +1,5 @@
-# Моё резюме
+# Йога туры
 
-## Резуультат вы можете посмотреть тут
+## Результат вы можете посмотреть тут
 
-[Моя первая работа на HTML & CSS](https://irina-rudakova.github.io/resume/)
+[Кликни сюда для просмотра ризультата](https://irina-rudakova.github.io/Yoga-retreats/)
